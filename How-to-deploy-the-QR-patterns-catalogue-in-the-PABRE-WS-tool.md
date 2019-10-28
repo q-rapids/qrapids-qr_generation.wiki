@@ -2,6 +2,7 @@
 PABRE provides the functionality to import a catalogue from a JSON file.
 
 You can define your own catalogue or use an existing catalogue as the one provided as an example in github at:
+
 [[https://github.com/q-rapids/qrapids-qr_generation/blob/master/src/main/resources/QRcatalog.json]]
 
 You can import the catalogue into PABRE by invoking the following endpoint, with the JSON in the body of the message. 
