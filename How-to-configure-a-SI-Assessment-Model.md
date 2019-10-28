@@ -15,11 +15,11 @@ There is a preliminary step consisting in choosing which factors will impact the
 This step has the objective of gathering the structure of the SI estimation model, the categories for each variable, and the corresponding numeric ranges for each category.
 
 1. **Definition of ordinal categories or labels for the factors of the SI** : the resulting model will deal with categories for every variable; therefore, it is necessary to elicit meaningful categories with an enough level of granularity corresponding to the desired discretization function for the factors. For instance:
-* Low, Medium, High
-* Very Low, Low, Medium, High, Very High
+..* Low, Medium, High
+..* Very Low, Low, Medium, High, Very High
 2. **To translate numbers to categories or labels**. As factors are measured in the [0, 1] range, it is necessary to define the &quot;translation&quot; formula from numerical values to the categories/labels elicited in step a. This function can be as simple as a range for each category. For example, &quot; **Code Quality&quot;** factor could have the following categories:
-* Low [0, 0.3), Medium [0.3 and 0.7) and High [0.7, 1].
-* Very Low [0, 0.3), Low [0.3, 0.5), Medium [0.5 and 0.7), High [0.7, 0.9) and Very High [0.9, 1].
+..* Low [0, 0.3), Medium [0.3 and 0.7) and High [0.7, 1].
+..* Very Low [0, 0.3), Low [0.3, 0.5), Medium [0.5 and 0.7), High [0.7, 0.9) and Very High [0.9, 1].
 3. **Assign probabilities for each category of the parent factors**. These probabilities can be computed using the historical data collected until the moment this step is performed. The historical data considered have to belong to the product/project where the new SI is being created. This process can be achieved with the SI assessment java project.
 
 **NOTE: In order to prepare the Outcome Adequacy validation step later on, it is recommended to quantify probabilities using approximately the 70% of the data, reserving the remaining 30% for the validation. This 30% has to belong to the data having the manually assessed states of the SI.**
@@ -75,8 +75,3 @@ To validate the SI estimation model with real data from a past period. The follo
 
 1. Compile the values of the factors for the 30% of the data excluded when quantifying probabilities and their obtained corresponding categories into 8-10 scenarios to validate the model, using the ranges of the factors elicited in the first step. For each combination of factors, compile the resulting past assessment for the SI.
 2. Input the scenario to test one by one and assess the model&#39;s output compared to the past-assessed SI. If recalibration of a specific row of the CPT is needed, refine and proceed to the next scenario. If the recalibration involves tuning the parents&#39; probabilities. If the recalibration involves tuning the parents&#39; probabilities, then the already assessed scenarios of this validation need to be validated again.
-***
-
-***
-
-***
