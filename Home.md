@@ -51,8 +51,10 @@ In the Quality Requirements Generation Wiki you can find different kinds of docu
     </td>
 </tr>
 <tr>
-    <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_developers_icon.png"  width="50"><br>Developers</th>
+    <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_developers_icon.png"  width="50"> 
+ <br>Developers</th>
     <td>
+    </td>   <td>
       <ul>
         <li><a href="https://github.com/orgs/q-rapids/teams/q-rapids-development">Q-Rapids Developers Team</a></li>
         <li><a href="https://github.com/q-rapids/qrapids-qr_generation/issues">adding issues</a></li>
