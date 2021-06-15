@@ -40,7 +40,7 @@ In the Quality Requirements Generation Wiki you can find different kinds of docu
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/quality_modellers_icon.png" width="50"><br>Quality Modeller</th>
     <td>
       <ul>
-        <li>[[How to configure the QR patterns catalogue]]</li>
+        <li><a href="https://github.com/q-rapids/qrapids-dashboard/wiki/How-to-manage-Quality-Requirements-Patterns">How to configure the QR patterns catalogue</a></li>
      </ul>
     </td>
     <td>
